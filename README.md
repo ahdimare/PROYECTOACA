@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Portal SST CUN</title>
 <style>
 :root{--navy:#092657;--blue:#12489a;--green:#087253;--gold:#ffcb35;--ink:#162942;--muted:#4d6179;--paper:#f1f5fa;--line:#d9e3ee;--white:#fff}
