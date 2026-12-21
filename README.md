@@ -1,4 +1,4 @@
-<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Portal SST CUN</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Portal SST CUN</title>
 <style>
 :root{--navy:#092657;--blue:#12489a;--green:#087253;--gold:#ffcb35;--ink:#162942;--muted:#4d6179;--paper:#f1f5fa;--line:#d9e3ee;--white:#fff}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}a{color:var(--blue)}button,input,select{font:inherit}button{cursor:pointer;border:0;border-radius:10px;padding:11px 17px;background:var(--green);color:white;font-weight:650}button:hover{filter:brightness(.91)}input,select{border:1px solid #a7b8ca;border-radius:9px;padding:10px 12px;background:white;color:var(--ink)}:focus-visible{outline:3px solid #e59b00;outline-offset:3px}
