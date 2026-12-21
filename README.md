@@ -73,4 +73,4 @@ m.onsubmit=e=>{e.preventDefault();if(e.target.id==='f'){let n=0;Q.forEach((x,i)=
 else{const x=IND[$('ind').value],v=[...e.target.querySelectorAll('input')].map(i=>i.valueAsNumber),r=calc(v[0],v[1],x[3],v[2]);$('out').textContent=r===null?'Revisa los datos: sin negativos y el denominador mayor que cero.':(($('ind').value==='2'||$('ind').value==='5')&&v[0]>v[1])?'El numerador no puede superar el total.':`Resultado: ${r.toFixed(2)} ${$('ind').value==='2'||$('ind').value==='5'?'%':x[3]===100?'por cada 100 trabajadores':'por cada 100.000 trabajadores'}. Fórmula: numerador ÷ denominador × ${x[3]}.`}};
 q.oninput=()=>{const t=q.value.trim().toLowerCase();if(!t)return go();const all=[...Object.entries(T).flatMap(([k,v])=>v[1].map(x=>[x[0],x[1],k])),...N.map(n=>[n[0],n[2],'normas']),...Object.entries(MOD).map(([k,n])=>[n,'Módulo',k])];m.innerHTML='<h1>Resultados</h1>'+(all.filter(x=>(x[0]+x[1]).toLowerCase().includes(t)).map(x=>card(`<a href="#${x[2]}">${x[0]}</a>`,x[1])).join('')||'<p>Sin resultados.</p>')};
 onhashchange=()=>{q.value='';go();m.focus()};go();
-</script></html>
+</script>
